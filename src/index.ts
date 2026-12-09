@@ -6,7 +6,7 @@ import usersRoutes from './routes/users/users_routes'
 import authUser from './middlewares/users/user_auth'
 import { connectDB } from './db'
 import dotenv from 'dotenv'
-import './cron/subscriptionReminder.cron';
+// import './cron/subscriptionReminder.cron';
 
 dotenv.config();
 
